@@ -1,6 +1,6 @@
 cask "roster" do
-  version "1.2.3"
-  sha256 "9f26ac6af3eb4f2c04b01dee9a617f2e6cc406d30a52b253207223272a38a3b3"
+  version "1.2.4"
+  sha256 "15ac99d22b48ff3b7c52f707b868aa64f2d8e227ce6f49096f8f4dfd348a1177"
 
   url "https://github.com/Kittenyi/roster/releases/download/v#{version}/roster_#{version}_arm64.dmg"
   name "册 Roster"
